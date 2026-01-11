@@ -1,0 +1,159 @@
+/* ===== GLOBAL PAGE ===== */
+
+/* ===== AUTH CARD ===== */
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
+.auth-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* ===== FORM ===== */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.auth-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-form button:hover {
+  background: #1d4ed8;
+}
+
+.auth-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== TEXT ===== */
+.error-text {
+  color: #ff6b6b;
+  text-align: center;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.auth-footer span {
+  color: #60a5fa;
+  cursor: pointer;
+}
+/* ===== FORM WRAPPER ===== */
+.form-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 500px;
+}
+
+/* ===== FORM LAYOUT ===== */
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;   /* 🔥 THIS FIXES ATTACHED INPUTS */
+}
+
+/* ===== INPUTS ===== */
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ===== BUTTON ===== */
+.form-grid button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* ===== GLOBAL PAGE LAYOUT ===== */
+.page {
+  min-height: calc(100vh - 70px); /* navbar height */
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* ===== CONTENT WIDTH CONTROL ===== */
+.page-content {
+  width: 100%;
+  max-width: 1100px;   /* 🔥 real-world width */
+}
+
+/* ===== CARD (FOR FORMS / BOXES) ===== */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 40px;
+}
+
+/* ===== HEADINGS ===== */
+.page h1, .page h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== FORM ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.form button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.9;
+}
