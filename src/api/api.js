@@ -1,4 +1,4 @@
-const API_URL = "https://e-learning-backend-6zxn.onrender.com";
+const API_URL = "https://e-learning-backend-6zxn.onrender.com/api";
 
 // SIGNUP
 export const signupUser = async (data) => {
@@ -26,7 +26,7 @@ export const getCourses = async () => {
   return res.json();
 };
 
-// CREATE COURSE (ADMIN)
+// CREATE COURSE
 export const createCourse = async (data) => {
   const token = localStorage.getItem("token");
 
@@ -42,7 +42,7 @@ export const createCourse = async (data) => {
   return res.json();
 };
 
-// ENROLL COURSE (USER)
+// ENROLL
 export const enrollCourse = async (courseId) => {
   const token = localStorage.getItem("token");
 
